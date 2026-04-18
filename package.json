@@ -9,9 +9,9 @@
   "scripts": {
     "predev": "node -e \"const fs=require('fs'); if(fs.existsSync('./public/sitemap.xml')) fs.unlinkSync('./public/sitemap.xml');\"",
     "prebuild": "node -e \"const fs=require('fs'); if(fs.existsSync('./public/sitemap.xml')) fs.unlinkSync('./public/sitemap.xml');\"",
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node init && next dev",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "postbuild": "next-sitemap --config next-sitemap.config.js",
     "lint": "next lint"
   },
